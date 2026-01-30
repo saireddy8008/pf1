@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>forms</title>
+</head>
+<body>
+
+<h1>Course Registration Form</h1>
+
+<form>
+    <fieldset>
+        <legend>Personal details</legend>
+        <table>
+            <tr>
+                <td><label for="fname">First Name</label></td>
+                <td><input type="text" id="fname" name="fname" placeholder="EX:Harshit" required></td>
+            </tr>
+
+            <tr>
+                <td><label for="surname">Surname</label></td>
+                <td><input type="text" id="surname" placeholder="EX:T" name="surname"></td>
+            </tr>
+
+            <tr>
+                <td><label for="mobile">Mobile number</label></td>
+                <td><input type="tel" id="mobile" name="mobile" placeholder="EX:987-897-0987" required></td>
+            </tr>
+
+            <tr>
+                <td><label for="email">Email</label></td>
+                <td><input type="email" id="email" name="email" placeholder="EX:Harshit@gmail" required></td>
+            </tr>
+
+            <tr>
+                <td><label for="password">Password</label></td>
+                <td><input type="password" id="password" name="password" required placeholder="min 8 characters"></td>
+            </tr>
+
+            <tr>
+                <td><label for="confirm_password">Confirm Password</label></td>
+                <td><input type="password" id="confirm_password" name="confirm_password" required placeholder="min 8 characters"></td>
+            </tr>
+
+            <tr>
+                <td><label for="dob">DOB</label></td>
+                <td><input type="date" id="dob" name="dob" required></td>
+            </tr>
+
+            <tr>
+                <td><label for="age">AGE</label></td>
+                <td><input type="number" id="age" name="age" min="18" max="100" required></td>
+            </tr>
+
+            <tr>
+                <td>Gender</td>
+                <td>
+                    <input type="radio" id="male" name="gender" value="Male" required>
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender" value="Female">
+                    <label for="female">Female</label>
+
+                    <input type="radio" id="others" name="gender" value="Others">
+                    <label for="others">Others</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="country">Select Country</label></td>
+                <td>
+                    <select id="country" name="country">
+                        <option value="INDIA">INDIA</option>
+                        <option value="USA">USA</option>
+                        <option value="China">China</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="picture">Upload Picture</label></td>
+                <td><input type="file" id="picture" name="picture"></td>
+            </tr>
+
+            <tr>
+                <td><input type="reset" value="Reset"></td>
+            </tr>
+        </table>
+    </fieldset>
+
+    <fieldset>
+        <legend>Course Details</legend>
+        <table>
+            <tr>
+                <td><label for="course">Select Course</label></td>
+                <td>
+                    <select id="course" name="course" required>
+                        <option value="Java Full Stack">Java Full Stack</option>
+                        <option value="DSA">DSA</option>
+                        <option value="AI">AI</option>
+                        <option value="Data Science">Data Science</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Delivery Mode</td>
+                <td>
+                    <input type="radio" id="online" name="delivery_mode" value="Online" required>
+                    <label for="online">Online</label>
+
+                    <input type="radio" id="offline" name="delivery_mode" value="Offline">
+                    <label for="offline">Offline</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="institute">INSTITUTE NAME</label></td>
+                <td><input type="text" id="institute" value="TAP ACADEMY" readonly></td>
+            </tr>
+
+            <tr>
+                <td colspan="2">
+                    <label for="knowledge">Choose your present Coding knowledge level</label><br>
+                    <input type="range" id="knowledge" name="knowledge" min="1" max="5">
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="comments">Additional Comments</label></td>
+                <td><textarea id="comments" name="comments" rows="4" cols="40"></textarea></td>
+            </tr>
+        </table>
+    </fieldset>
+
+    <br>
+    <input type="submit" value="Submit">
+</form>
+
+</body>
+</html>

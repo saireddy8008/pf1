@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Final Project HTML</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #222;
+            color: white;
+            padding: 10px 20px;
+            flex-wrap: wrap;
+        }
+
+        .left-header {
+            display: flex;
+            align-items: center;
+        }
+
+        .left-header img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            margin-right: 10px;
+        }
+
+        nav {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            padding: 10px 15px;
+            border: 2px solid white;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        nav a:hover {
+            background-color: white;
+            color: #222;
+        }
+
+        section {
+            padding: 40px;
+        }
+
+        /* About Section */
+        #about h1 {
+            text-align: center;
+        }
+
+        #about p {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        table {
+            width: 80%;
+            margin: auto;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 2px solid black;
+            padding: 15px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        hr {
+            width: 90%;
+            margin: 40px auto;
+            border: 1px solid #ccc;
+        }
+
+        /* Projects Section */
+        #projects h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            width: 80%;
+            margin: auto;
+        }
+
+        .project-box {
+            border: 2px solid #222;
+            padding: 30px;
+            text-align: center;
+            background-color: #f9f9f9;
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+        }
+
+        .project-box:hover {
+            background-color: #222;
+            color: white;
+        }
+
+        /* HTML Section */
+        #html h2,
+        #tap h2,
+        #feedback h2,
+        #aboutyou h2 {
+            text-align: left;
+            margin-bottom: 20px;
+        }
+
+        #html p {
+            width: 85%;
+            margin: auto;
+            text-align: justify;
+        }
+
+        /* Tap Academy Section */
+        #tap iframe {
+            display: block;
+            margin: 20px auto;
+            width: 80%;
+            height: 400px;
+            border: 2px solid #ccc;
+        }
+
+        #tap a {
+            display: block;
+            text-align: center;
+            margin-top: 15px;
+            font-weight: bold;
+            text-decoration: none;
+            color: #0066cc;
+        }
+
+        #tap a:hover {
+            text-decoration: underline;
+        }
+
+        /* Feedback Section */
+        #feedback form {
+            width: 80%;
+            margin: 0 auto;
+            text-align: left;
+        }
+
+        #feedback textarea {
+            width: 100%;
+            height: 150px;
+            padding: 10px;
+            font-size: 16px;
+            margin-bottom: 15px;
+            resize: vertical;
+        }
+
+        #feedback button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #222;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        #feedback button:hover {
+            background-color: #0066cc;
+        }
+
+        #feedback strong {
+            display: block;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        /* About You Form */
+        #aboutyou form {
+            width: 60%;
+            margin: 0 auto;
+            text-align: left;
+        }
+
+        #aboutyou form label {
+            display: block;
+            margin: 15px 0 5px;
+            font-weight: bold;
+        }
+
+        #aboutyou form input,
+        #aboutyou form textarea,
+        #aboutyou form input[type="range"] {
+            width: 100%;
+            padding: 10px;
+            font-size: 16px;
+        }
+
+        #aboutyou form input[type="submit"],
+        #aboutyou form input[type="reset"] {
+            width: 45%;
+            margin: 10px 2.5%;
+            padding: 10px;
+            font-size: 16px;
+            background-color: #222;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        #aboutyou form input[type="submit"]:hover,
+        #aboutyou form input[type="reset"]:hover {
+            background-color: #0066cc;
+        }
+
+        /* Responsive Nav Buttons */
+        @media (max-width: 800px) {
+            nav {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="left-header">
+        <img src="C:\html\finalproject\sai pic.jpeg" alt="My Photo">
+        <h3>Created by<br>sai Reddy</h3>
+    </div>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects" target="_blank">Projects</a>
+        <a href="#html">What is HTML?</a>
+        <a href="#tap">About Tap Academy</a>
+        <a href="#feedback">Feedback</a>
+        <a href="#aboutyou">About You</a>
+    </nav>
+</header>
+
+<!-- About Section -->
+<section id="about">
+    <h1>Pulla Hari Sairam Reddy</h1>
+    <p>
+        Full Stack Web Developer | Proficient in Java, HTML, CSS, MySQL |
+        Alumni of SITAMS College | Lifelong Learner and Mentor at Tap Academy
+    </p>
+
+    <table>
+        <tr>
+            <th>Projects</th>
+            <th>Experience</th>
+            <th>Frontend</th>
+            <th>Backend</th>
+            <th>Database</th>
+        </tr>
+        <tr>
+            <td>6+</td>
+            <td>0</td>
+            <td>HTML<br>CSS</td>
+            <td>Python<br>Java</td>
+            <td>SQL</td>
+        </tr>
+    </table>
+</section>
+
+<hr>
+
+<!-- Projects Section -->
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project-grid">
+        <a href="C:\html\day1\index.html" class="project-box" target="blank">Project 1<br>Multimedia</a>
+        <a href="C:\html\day2\table.html" class="project-box" target="blank">Project 2<br>Table</a>
+        <a href="C:\html\day4\day5\forms.html" class="project-box" target="blank">Project 3<br>Form</a>
+        <a href="C:\html\day4\hyperlinks.html" class="project-box" target="blank">Project 4<br>Hyperlinks</a>
+        <a href="C:\html\day3\list.html" class="project-box" target="blank">Project 5<br>List</a>
+        <a href="C:\html\day4\day5\day6\quide.html" class="project-box" target="blank">Project 6<br>Iframes</a>
+    </div>
+</section>
+
+<hr>
+
+<!-- What is HTML Section -->
+<section id="html">
+    <h2>What is HTML  ?</h2>
+    <p>
+        HTML  (HyperText Markup Language) is the standard markup language used to create and structure
+        web pages. It defines the structure of content such as headings, paragraphs, images, links,
+        tables, and forms using a system of tags and elements.
+    </p>
+    <br>
+    <p> 
+        HTML works alongside CSS and JavaScript to create modern web applications. While HTML provides
+        the skeleton of a webpage, CSS enhances visual appearance, and JavaScript adds interactivity.
+    </p>
+    <br>
+    <p>
+        Being platform-independent and supported by all browsers, HTML is the foundation of web
+        development and an essential skill for aspiring software and web developers.
+    </p>
+</section>
+
+<hr>
+
+<!-- About Tap Academy Section -->
+<section id="tap">
+    <h2>About Tap Academy</h2>
+
+    <iframe src="https://thetapacademy.com" title="Tap Academy Website"></iframe>
+
+    <a href="https://thetapacademy.com" target="_blank">Explore Tap</a>
+</section>
+
+<hr>
+
+<!-- Feedback Section -->
+<section id="feedback">
+    <h2>Feedback</h2>
+    <form>
+        <strong>Feedback:</strong>
+        <textarea placeholder="Write your feedback here..."></textarea>
+        <br>
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<hr>
+
+<!-- About You Section -->
+<section id="aboutyou">
+    <h2>About You</h2>
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit number" required>
+
+        <label for="rating">Rating (1 to 10):</label>
+        <input type="range" id="rating" name="rating" min="1" max="10" value="5">
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </form>
+</section>
+
+</body>
+</html>
